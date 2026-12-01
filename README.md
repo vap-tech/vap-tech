@@ -18,7 +18,7 @@
 - [**Intel NUC M15 light bar**](https://github.com/vap-tech/intel-nuc-m15-lightbar-linux) и [**TwoTrees SK1 display**](https://github.com/vap-tech/twotrees-sk1-display) — реверс протоколов устройств и доки по работе с ними.
 - [**Codex Pulse**](https://github.com/vap-tech/codex-pulse) — индикатор использования Codex и лимитов в трее KDE Plasma.
 
-## 🐍 Змейка на графике активности
+## 🐍 TODO..
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vap-tech/vap-tech/contribution-art/snake-dark.svg">
