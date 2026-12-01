@@ -1,19 +1,26 @@
-# vap-tech
+# Привет, я vap-tech 👋
 
-I build the stuff between the chip and the screen. Right now that’s **Vela**, a Rust microkernel that boots on a Tab5 and runs apps from microSD. Elsewhere I poke at undocumented hardware and turn the results into Linux tools.
+🐍 **Python backend-разработчик в RU-CENTER (группа «Рунити»).** В личных проектах люблю спускаться от веб-сервисов к протоколам, Linux и железу.
+
+![Python](https://img.shields.io/badge/backend-Python-3572A5?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/bare%20metal-Rust-CC5328?style=flat-square&logo=rust&logoColor=white)
+![Linux](https://img.shields.io/badge/tools-Linux-537A50?style=flat-square&logo=linux&logoColor=white)
+
+## 🧪 Бэкенд и протоколы
+
+- [**epp-lab**](https://github.com/vap-tech/epp-lab) — личная лаборатория по EPP, протоколу между регистраторами и реестрами доменов. Тема близка к моей работе с доменами.
+- [**RepUI**](https://github.com/vap-tech/RepUI) — компоненты Django на шаблонах, HTML и HTMX.
+- [**QR2Finance**](https://github.com/vap-tech/qr2finance) — учёт расходов по чекам через Telegram-бота, API и веб-интерфейс.
+
+## 🦀 Железо и Linux
+
+- [**Vela**](https://github.com/vap-tech/esp32-vela-kernel) — моё микроядро на Rust. Загружается на M5Stack Tab5 и запускает приложения с microSD.
+- [**Intel NUC M15 light bar**](https://github.com/vap-tech/intel-nuc-m15-lightbar-linux) и [**TwoTrees SK1 display**](https://github.com/vap-tech/twotrees-sk1-display) — разбираю протоколы устройств и документирую, как с ними работать.
+- [**Codex Pulse**](https://github.com/vap-tech/codex-pulse) — индикатор использования Codex и лимитов в трее KDE Plasma.
+
+## 🐍 Змейка на графике активности
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vap-tech/vap-tech/contribution-art/snake-dark.svg">
   <img alt="An animated snake eating squares on my GitHub contribution graph" src="https://raw.githubusercontent.com/vap-tech/vap-tech/contribution-art/snake.svg">
 </picture>
-
-| Project | What it does |
-| --- | --- |
-| [Vela](https://github.com/vap-tech/esp32-vela-kernel) | Rust microkernel for the M5Stack Tab5 with dual-core RISC-V, capability IPC, and apps on microSD. |
-| [Intel NUC M15 light bar](https://github.com/vap-tech/intel-nuc-m15-lightbar-linux) | Linux tools and WMI protocol notes for the laptop’s RGB light bar. |
-| [TwoTrees SK1 display](https://github.com/vap-tech/twotrees-sk1-display) | Protocol documentation for the 3D printer’s display. |
-| [Codex Pulse](https://github.com/vap-tech/codex-pulse) | Native KDE Plasma tray indicator for Codex usage and rate limits. |
-| [RepUI](https://github.com/vap-tech/RepUI) | Server-first Django components built around templates, HTML, and HTMX. |
-| [QR2Finance](https://github.com/vap-tech/qr2finance) | Expense tracking from receipts with a Telegram bot, API, and web dashboard. |
-
-The [bare-metal ESP32-P4 runtime](https://github.com/vap-tech/esp32-p4-v1.3-rast) and [Guition display experiments](https://github.com/vap-tech/esp-32-p4-v1.3) cover earlier board and display bring-up work.
