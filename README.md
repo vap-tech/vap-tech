@@ -8,7 +8,7 @@
 
 ## 🧪 Бэкенд и протоколы
 
-- [**epp-lab**](https://github.com/vap-tech/epp-lab) — личная лаборатория по EPP, протоколу между регистраторами и реестрами доменов. Тема близка к моей работе.
+- [**epp-lab**](https://github.com/vap-tech/epp-lab) — личная лаборатория по EPP, протоколу между регистраторами и реестрами доменов.
 - [**RepUI**](https://github.com/vap-tech/RepUI) — компоненты Django на шаблонах, HTML и HTMX.
 - [**QR2Finance**](https://github.com/vap-tech/qr2finance) — учёт расходов по чекам через Telegram-бота, API и веб-интерфейс.
 
