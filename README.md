@@ -15,7 +15,7 @@
 ## 🦀 Железо и Linux
 
 - [**Vela**](https://github.com/vap-tech/esp32-vela-kernel) — моё микроядро на Rust. Загружается на M5Stack Tab5 и запускает приложения с microSD.
-- [**Intel NUC M15 light bar**](https://github.com/vap-tech/intel-nuc-m15-lightbar-linux) и [**TwoTrees SK1 display**](https://github.com/vap-tech/twotrees-sk1-display) — разбираю протоколы устройств и документирую, как с ними работать.
+- [**Intel NUC M15 light bar**](https://github.com/vap-tech/intel-nuc-m15-lightbar-linux) и [**TwoTrees SK1 display**](https://github.com/vap-tech/twotrees-sk1-display) — реверс протоколов устройств и доки по работе с ними.
 - [**Codex Pulse**](https://github.com/vap-tech/codex-pulse) — индикатор использования Codex и лимитов в трее KDE Plasma.
 
 ## 🐍 Змейка на графике активности
