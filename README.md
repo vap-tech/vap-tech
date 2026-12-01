@@ -1,8 +1,11 @@
-# Hi, I’m vap-tech
+# vap-tech
 
-I build bare-metal software, Linux utilities, and tools that make hardware easier to work with.
+I build the stuff between the chip and the screen. Right now that’s **Vela**, a Rust microkernel that boots on a Tab5 and runs apps from microSD. Elsewhere I poke at undocumented hardware and turn the results into Linux tools.
 
-[![Vela microkernel boot artwork](https://raw.githubusercontent.com/vap-tech/esp32-vela-kernel/main/vela_boot_and_display_assets/vela_boot.png)](https://github.com/vap-tech/esp32-vela-kernel)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vap-tech/vap-tech/contribution-art/snake-dark.svg">
+  <img alt="An animated snake eating squares on my GitHub contribution graph" src="https://raw.githubusercontent.com/vap-tech/vap-tech/contribution-art/snake.svg">
+</picture>
 
 | Project | What it does |
 | --- | --- |
